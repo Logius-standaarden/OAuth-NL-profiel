@@ -206,7 +206,9 @@ In addition to `private_key_jwt`, the client authentication method `tls_client_a
 <!-- iGov-NL : End of the additional content -->
 
 <aside class="note">
-Public Certificate Authorities are phasing out the Client Authentication Extended Key Usage (clientAuth EKU) in their TLS certificates, in line with the Chrome Root Program Policy, which requires public TLS certificates issued from 15 March 2027 onwards to contain only the Server Authentication EKU. Certificates issued before that date remain valid until they expire. As a result, newly issued or renewed certificates from public CAs can no longer be used for `tls_client_auth` [[rfc8705]]. Parties that want to continue using `tls_client_auth` are advised to use certificates issued by a private Certificate Authority that supports client authentication. `private_key_jwt` remains the mandatory client authentication method.
+Public Certificate Authorities are phasing out the Client Authentication Extended Key Usage (clientAuth EKU) in their TLS certificates, in line with the Chrome Root Program Policy, which requires public TLS certificates issued from 15 March 2027 onwards to contain only the Server Authentication EKU. Certificates issued before that date remain valid until they expire. As a result, newly issued or renewed certificates from public CAs can no longer be used for `tls_client_auth` [[rfc8705]]. 
+   
+Parties that want to continue using `tls_client_auth` are advised to use certificates issued by a private Certificate Authority that supports client authentication. `private_key_jwt` remains the mandatory client authentication method.
 </aside>
 
 <!-- iGov-NL : the folowing example only relates to private key jwt and not the tls_client_auth -->
